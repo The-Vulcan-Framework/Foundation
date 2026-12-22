@@ -18,6 +18,7 @@
   /></a>
 </h1>
 
+[![Rustdoc](https://github.com/The-Vulcan-Framework/Foundation/actions/workflows/Rustdoc.yml/badge.svg?branch=develop)](https://github.com/The-Vulcan-Framework/Foundation/actions/workflows/Rustdoc.yml?query=branch=develop)
 [![Clippy](https://github.com/The-Vulcan-Framework/Foundation/actions/workflows/Clippy.yml/badge.svg?branch=develop)](https://github.com/The-Vulcan-Framework/Foundation/actions/workflows/Clippy.yml?query=branch%3Adevelop)
 [![Rustfmt](https://github.com/The-Vulcan-Framework/Foundation/actions/workflows/Rustfmt.yml/badge.svg?branch=develop)](https://github.com/The-Vulcan-Framework/Foundation/actions/workflows/Rustfmt.yml?query=branch%3Adevelop)
 [![Tests](https://github.com/The-Vulcan-Framework/Foundation/actions/workflows/Tests.yml/badge.svg?branch=develop)](https://github.com/The-Vulcan-Framework/Foundation/actions/workflows/Tests.yml?query=branch%3Adevelop)
