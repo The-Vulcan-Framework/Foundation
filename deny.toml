@@ -1,0 +1,42 @@
+# =========================
+# LICENSES
+# =========================
+[licenses]
+confidence-threshold = 0.8
+
+allow = [
+  "MIT",
+  "Apache-2.0",
+  "BSD-2-Clause",
+  "BSD-3-Clause",
+  "ISC",
+  "Zlib",
+  "Unicode-3.0",
+]
+
+# =========================
+# PRIVATE PACKAGES
+# =========================
+[licenses.private]
+ignore = true
+
+# =========================
+# DEPENDENCY BANS
+# =========================
+[bans]
+multiple-versions = "warn"
+wildcards = "deny"
+highlight = "all"
+
+# =========================
+# DEPENDENCY SOURCES
+# =========================
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+
+allow-registry = [
+  "https://github.com/rust-lang/crates.io-index",
+]
+
+allow-org = { github = ["The-Vulcan-Framework"] }
