@@ -3,6 +3,7 @@
     height="100"
     alt="Vulcan Foundation"
   />
+  <br>
   <a href="https://github.com/The-Vulcan-Framework/.github/blob/master/.github/SUPPORTED_VERSIONS.md">
     <img src="https://img.shields.io/badge/Release-DEV-white?style=flat&amp;labelColor=30363d"
       alt="Release status: Development"
