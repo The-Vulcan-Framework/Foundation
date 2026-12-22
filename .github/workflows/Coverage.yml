@@ -1,0 +1,23 @@
+name: Coverage
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  coverage:
+
+    # -------------------------
+    # CODE COVERAGE
+    # -------------------------
+
+    uses: The-Vulcan-Framework/.github/.github/workflows/Coverage.yml@master
