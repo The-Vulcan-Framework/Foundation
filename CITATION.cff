@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it using the metadata from this file.
+title: The Vulcan Framework - Foundation
+abstract: >
+  The foundational library of The Vulcan Framework, providing
+  reusable types, data structures, collections, value objects,
+  and utilities for building modular, type-safe, and maintainable
+  Rust applications.
+type: software
+
+license-url: "https://github.com/The-Vulcan-Framework/Foundation/blob/master/LICENSE"
+
+url: "https://the-vulcan-framework.github.io/"
+repository-code: "https://github.com/The-Vulcan-Framework/Foundation"
+
+authors:
+  - family-names: Galić
+    given-names: Danijel
+    alias: dieselxxx
+    orcid: "https://orcid.org/0000-0002-4447-1352"
+    website: "https://github.com/dieselxxx"
+
+  - name: The Vulcan Framework
+    address: "Privalj b.b. Kočerin"
+    post-code: "88226"
+    city: "Široki Brijeg"
+    region: "Hercegovina"
+    country: "BA"
+    email: "danijel.galic@outlook.com"
+    tel: "+38763407111"
+    website: "https://the-vulcan-framework.github.io/"
+
+keywords:
+  - rust
+  - framework
+  - vulcan
+  - foundation
+
+identifiers:
+  - type: url
+    value: "https://github.com/The-Vulcan-Framework/Foundation"
+    description: Official source code repository of Vulcan Foundation.

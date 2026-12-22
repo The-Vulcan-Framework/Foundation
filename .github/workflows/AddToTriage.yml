@@ -1,0 +1,23 @@
+name: Add to Triage
+
+on:
+  issues:
+    types: [opened]
+
+  pull_request:
+    types: [opened]
+
+permissions: {}
+
+jobs:
+  add-to-triage:
+
+    # -------------------------
+    # ADD TO TRIAGE
+    # -------------------------
+
+    name: Add issue or pull request to Triage
+    uses: The-Vulcan-Framework/.github/.github/workflows/AddToProject.yml@master
+
+    secrets:
+      GH_TOKEN: ${{ secrets.GH_TOKEN }}
