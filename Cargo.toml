@@ -1,0 +1,74 @@
+# =========================
+# PACKAGE
+# =========================
+[package]
+name = "vulcan-foundation"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85.0"
+
+description = "The foundational library of The Vulcan Framework, providing reusable types, data structures, collections, value objects, and utilities for building modular, type-safe, and maintainable Rust applications."
+homepage = "https://the-vulcan-framework.github.io/"
+repository = "https://github.com/The-Vulcan-Framework/Foundation"
+readme = "README.md"
+license-file = "LICENSE"
+
+keywords = [
+  "rust",
+  "framework",
+  "vulcan",
+  "foundation",
+]
+
+categories = [
+  "rust-patterns",
+]
+
+publish = false
+
+# =========================
+# LIBRARY
+# =========================
+[lib]
+name = "vulcan_foundation"
+path = "src/lib.rs"
+
+# =========================
+# DEPENDENCIES
+# =========================
+[dependencies]
+
+# =========================
+# DEVELOPMENT DEPENDENCIES
+# =========================
+[dev-dependencies]
+
+# =========================
+# RUST LINTS
+# =========================
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+unreachable_pub = "warn"
+unused_must_use = "deny"
+
+# =========================
+# CLIPPY LINTS
+# =========================
+[lints.clippy]
+all = { level = "warn", priority = -2 }
+correctness = { level = "deny", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "deny"
+unimplemented = "deny"
+dbg_macro = "deny"
+
+# =========================
+# RUSTDOC LINTS
+# =========================
+[lints.rustdoc]
+broken_intra_doc_links = "deny"
