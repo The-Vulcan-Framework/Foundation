@@ -1,0 +1,41 @@
+# =========================
+# COMPLEXITY
+# =========================
+cognitive-complexity-threshold = 20
+too-many-arguments-threshold = 5
+too-many-lines-threshold = 75
+excessive-nesting-threshold = 4
+
+# =========================
+# STRUCTS AND ENUMS
+# =========================
+max-fn-params-bools = 1
+
+# =========================
+# DOCUMENTATION
+# =========================
+check-private-items = true
+
+doc-valid-idents = [
+  "..",
+  "Vulcan",
+  "Rustdoc",
+  "Clippy",
+  "Rustfmt",
+]
+
+# =========================
+# NAMING
+# =========================
+upper-case-acronyms-aggressive = true
+
+# =========================
+# IMPORTS
+# =========================
+absolute-paths-max-segments = 3
+
+# =========================
+# TESTING
+# =========================
+allow-expect-in-tests = true
+allow-indexing-slicing-in-tests = true
